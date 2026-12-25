@@ -4,17 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="See how Edu2Career plans to help students explore careers through coursework and projects. Try a sample of our proposed GitHub integration.">
-  <meta name="theme-color" content="#163c32">
+  <meta name="theme-color" content="#123fce">
   <meta property="og:title" content="Edu2Career | Career guidance for students">
   <meta property="og:description" content="We're building Edu2Career to help students explore careers and decide what to learn next.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://edu2career.me/">
-  <meta property="og:image" content="https://edu2career.me/assets/images/campus.png">
-  <meta property="og:image:alt" content="Illustrative campus scene of students working together">
+  <meta property="og:image" content="https://edu2career.me/assets/images/edu2career-logo.png">
+  <meta property="og:image:alt" content="Edu2Career logo">
   <title>Edu2Career | Career guidance for students</title>
   <link rel="canonical" href="https://edu2career.me/">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-  <link rel="stylesheet" href="css/styles.css?v=task-sample">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=campus-survey">
   <script src="js/main.js?v=task-sample" defer></script>
 </head>
 <body>
@@ -31,10 +33,7 @@
       <nav class="navigation" id="navigation" aria-label="Main navigation">
         <a href="#approach">Our approach</a>
         <a href="#platform">Career example</a>
-        <a href="#github">GitHub integration</a>
-        <a href="#partnerships">Partnerships</a>
         <a href="#about">Founder</a>
-        <a href="#faq">FAQ</a>
         <a class="button button-small" href="#contact">Contact</a>
       </nav>
     </div>
@@ -43,7 +42,7 @@
   <main id="main">
     <section class="hero container" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">What jobs fit the work you’ve done?</h1>
+        <h1 id="hero-title">What jobs fit the <span>work you’ve done?</span></h1>
         <p class="hero-description">Edu2Career helps students connect class projects to careers. Choose a task from our sample survey to see the skill it demonstrates and which jobs use it.</p>
         <div class="hero-actions">
           <a class="button" href="#sample-project">Try a sample project</a>
@@ -51,27 +50,29 @@
         </div>
       </div>
       <aside class="task-sample" id="sample-project" aria-labelledby="sample-title" tabindex="-1">
-        <h2 id="sample-title">Sample project · Class survey</h2>
-        <p class="task-hint">Choose a task</p>
-        <div class="observations" role="group" aria-label="Choose a task to see the skill it shows">
-          <button type="button" aria-pressed="true" aria-controls="cleaning-note">
-            <svg viewBox="0 0 64 48" aria-hidden="true">
-              <rect x="3" y="4" width="58" height="40" rx="4" fill="#e4eee6"/>
-              <path fill="#f7daa1" d="M3 18h58v12H3z"/>
-              <path stroke="#527b69" fill="none" d="M3 17h58M3 31h58M18 4v40M39 4v40"/>
-              <path stroke="currentColor" stroke-width="2" d="M8 11h5m10 0h10m11 0h12M8 38h5m10 0h10m11 0h12"/>
-              <path stroke="#99532b" stroke-width="2" d="M1 24h62"/>
-            </svg>
-            Removed duplicate responses
-          </button>
-          <button type="button" aria-pressed="false" aria-controls="chart-note">
-            <svg viewBox="0 0 64 48" aria-hidden="true">
-              <path fill="#9ab9a3" d="M6 26h13v16H6zM45 15h13v27H45z"/>
-              <path fill="#22634b" d="M25 5h14v37H25z"/>
-              <path stroke="currentColor" stroke-width="2" d="M1 43h62"/>
-            </svg>
-            Charted responses by year
-          </button>
+        <h2 id="sample-title"><span class="sample-label">Sample project</span><span class="visually-hidden"> · </span>Class survey</h2>
+        <div class="task-options">
+          <p class="task-hint">Choose a task</p>
+          <div class="observations" role="group" aria-label="Choose a task to see the skill it shows">
+            <button type="button" aria-pressed="true" aria-controls="cleaning-note">
+              <svg viewBox="0 0 64 48" aria-hidden="true">
+                <rect x="3" y="4" width="58" height="40" rx="4" fill="#e7edff"/>
+                <path fill="#afc3ff" d="M3 18h58v12H3z"/>
+                <path stroke="#6278ab" fill="none" d="M3 17h58M3 31h58M18 4v40M39 4v40"/>
+                <path stroke="currentColor" stroke-width="2" d="M8 11h5m10 0h10m11 0h12M8 38h5m10 0h10m11 0h12"/>
+                <path stroke="#24272d" stroke-width="2" d="M1 24h62"/>
+              </svg>
+              Removed duplicate responses
+            </button>
+            <button type="button" aria-pressed="false" aria-controls="chart-note">
+              <svg viewBox="0 0 64 48" aria-hidden="true">
+                <path fill="#829de9" d="M6 26h13v16H6zM45 15h13v27H45z"/>
+                <path fill="#123fce" d="M25 5h14v37H25z"/>
+                <path stroke="currentColor" stroke-width="2" d="M1 43h62"/>
+              </svg>
+              Charted responses by year
+            </button>
+          </div>
         </div>
         <div class="annotations" aria-live="polite">
           <div id="cleaning-note">
@@ -289,7 +290,18 @@
   </main>
 
   <footer class="site-footer container">
-    <div class="footer-top"><div><a class="brand" href="#home" aria-label="Edu2Career home"><img class="brand-logo" src="assets/images/edu2career-logo.png" width="2172" height="724" alt="Edu2Career" loading="lazy" decoding="async"></a></div><nav class="footer-links" aria-label="Footer navigation"><a href="#approach">Our approach</a><a href="#platform">Career example</a><a href="#about">Founder</a><a href="https://www.linkedin.com/company/105501649/" target="_blank" rel="noopener noreferrer">Company LinkedIn</a></nav></div>
+    <div class="footer-top">
+      <div><a class="brand" href="#home" aria-label="Edu2Career home"><img class="brand-logo" src="assets/images/edu2career-logo.png" width="2172" height="724" alt="Edu2Career" loading="lazy" decoding="async"></a></div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#approach">Our approach</a>
+        <a href="#platform">Career example</a>
+        <a href="#github">GitHub integration</a>
+        <a href="#partnerships">Partnerships</a>
+        <a href="#about">Founder</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.linkedin.com/company/105501649/" target="_blank" rel="noopener noreferrer">Company LinkedIn</a>
+      </nav>
+    </div>
     <div class="footer-bottom"><p>Founded October 2024 <span aria-hidden="true">·</span> © <span id="year">2026</span> Edu2Career</p><a href="mailto:founder@edu2career.me">founder@edu2career.me</a></div>
   </footer>
 
