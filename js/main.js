@@ -7,7 +7,7 @@ function initNavigation() {
   const navigation = document.querySelector('#navigation');
   if (!toggle || !navigation) return;
 
-  const desktop = window.matchMedia('(min-width: 881px)');
+  const desktop = window.matchMedia('(min-width: 1041px)');
   const setMenu = open => {
     navigation.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
@@ -72,6 +72,20 @@ function initExperienceTabs() {
   });
   activate(tabs[0]);
   tablist.hidden = false;
+}
+
+function initProjectExample() {
+  const picker = document.querySelector('#project-picker');
+  const choice = document.querySelector('#project-choice');
+  const results = document.querySelectorAll('.sample-result');
+  if (!picker || !choice || !results.length) return;
+
+  const showProject = () => {
+    results.forEach(result => { result.hidden = result.id !== choice.value; });
+  };
+  choice.addEventListener('change', showProject);
+  showProject();
+  picker.hidden = false;
 }
 
 function initContactDialog() {
@@ -172,5 +186,6 @@ function initPageState() {
 
 initNavigation();
 initExperienceTabs();
+initProjectExample();
 initContactDialog();
 initPageState();
