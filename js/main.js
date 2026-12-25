@@ -74,16 +74,27 @@ function initExperienceTabs() {
   tablist.hidden = false;
 }
 
+function initNotebook() {
+  const tasks = document.querySelectorAll('.observations button');
+  const select = selected => {
+    tasks.forEach(task => {
+      const active = task === selected;
+      task.setAttribute('aria-pressed', String(active));
+      document.getElementById(task.getAttribute('aria-controls')).hidden = !active;
+    });
+  };
+  tasks.forEach(task => task.addEventListener('click', () => select(task)));
+  select(tasks[0]);
+}
+
 function initProjectExample() {
   const picker = document.querySelector('#project-picker');
-  const choice = document.querySelector('#project-choice');
   const results = document.querySelectorAll('.sample-result');
-  if (!picker || !choice || !results.length) return;
-
   const showProject = () => {
+    const choice = picker.querySelector('input:checked');
     results.forEach(result => { result.hidden = result.id !== choice.value; });
   };
-  choice.addEventListener('change', showProject);
+  picker.addEventListener('change', showProject);
   showProject();
   picker.hidden = false;
 }
@@ -186,6 +197,7 @@ function initPageState() {
 
 initNavigation();
 initExperienceTabs();
+initNotebook();
 initProjectExample();
 initContactDialog();
 initPageState();
