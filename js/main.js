@@ -74,7 +74,7 @@ function initExperienceTabs() {
   tablist.hidden = false;
 }
 
-function initNotebook() {
+function initTaskSample() {
   const tasks = document.querySelectorAll('.observations button');
   const select = selected => {
     tasks.forEach(task => {
@@ -85,6 +85,10 @@ function initNotebook() {
   };
   tasks.forEach(task => task.addEventListener('click', () => select(task)));
   select(tasks[0]);
+  document.querySelector('.hero-actions a[href="#sample-project"]').addEventListener('click', () => {
+    const active = document.querySelector('.observations [aria-pressed="true"]');
+    requestAnimationFrame(() => active.focus({ preventScroll: true }));
+  });
 }
 
 function initProjectExample() {
@@ -197,7 +201,7 @@ function initPageState() {
 
 initNavigation();
 initExperienceTabs();
-initNotebook();
+initTaskSample();
 initProjectExample();
 initContactDialog();
 initPageState();
