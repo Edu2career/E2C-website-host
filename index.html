@@ -14,7 +14,7 @@
   <title>Edu2Career | Career guidance for students</title>
   <link rel="canonical" href="https://edu2career.me/">
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
-  <link rel="stylesheet" href="css/styles.css?v=projects">
+  <link rel="stylesheet" href="css/styles.css?v=project-review">
   <script src="js/main.js?v=projects" defer></script>
 </head>
 <body>
@@ -45,9 +45,9 @@
       <div class="hero-copy">
         <p class="section-label">Career guidance for students</p>
         <h1 id="hero-title">Turn your projects into a career plan</h1>
-        <p class="hero-description">We're building Edu2Career to help students understand the skills they've developed through coursework and projects, explore careers, and decide what to learn next.</p>
+        <p class="hero-description">We're building Edu2Career to help you see which jobs fit your coursework and what to practise next.</p>
         <div class="hero-actions">
-          <a class="button" href="#platform">Explore the platform <svg class="icon" aria-hidden="true"><use href="assets/icons/ui.svg#arrow-right"></use></svg></a>
+          <a class="button" href="#platform">See a career example <svg class="icon" aria-hidden="true"><use href="assets/icons/ui.svg#arrow-right"></use></svg></a>
           <a class="text-link" href="#github">Try the GitHub example</a>
         </div>
       </div>
@@ -149,13 +149,12 @@
       <div class="container project-grid">
         <div>
           <p class="section-label">Proposed GitHub integration</p>
-          <h2 id="github-title">Connect your GitHub projects to your career goals</h2>
-          <p>We're exploring a way for you to choose a repository and see how your work relates to a job you're considering. You'd review the skills the project suggests and tell us which parts you built.</p>
-          <p>Try a sample project to see the kind of feedback you could get. This example uses fictional data and doesn't connect to GitHub.</p>
+          <h2 id="github-title">What skills does your code show?</h2>
+          <p>Choose a fictional project to see how its code relates to a job. This preview doesn't access GitHub.</p>
         </div>
         <div class="sample">
           <div id="project-picker" hidden>
-            <label for="project-choice">Sample repository</label>
+            <label for="project-choice">Choose a sample project</label>
             <select id="project-choice">
               <option value="survey">survey-analysis</option>
               <option value="library">campus-library-api</option>
@@ -180,6 +179,7 @@
             </article>
           </div>
         </div>
+        <p class="proposal-note">The proposed integration would let you select a repository and identify which parts you built.</p>
       </div>
     </section>
 
